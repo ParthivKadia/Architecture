@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+/* @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
 @import "tailwindcss";
 
 @theme {
@@ -20,4 +20,42 @@ button {
 
 .input {
   @apply rounded-xl border border-gray-300 p-4 w-full focus:outline-none focus:ring-2 focus:ring-purple-500;
+} */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-poppins: "Poppins", sans-serif;
+  --color-brand-blue: #1A56DB;
+  --color-brand-navy: #1B1B2F;
+  --color-brand-lightblue: #E6F1FB;
+}
+
+html,
+body {
+  overflow-x: hidden;
+}
+
+body {
+  @apply bg-white text-slate-800 text-sm font-poppins antialiased;
+}
+
+button {
+  @apply cursor-pointer;
+}
+
+.input {
+  @apply rounded-xl border border-gray-300 p-4 w-full focus:outline-none focus:ring-2 focus:ring-blue-600;
+}
+
+.btn-primary {
+  @apply bg-[#1A56DB] text-white px-6 py-3 rounded-xl font-semibold hover:bg-[#1648c0] transition-all;
+}
+
+.btn-secondary {
+  @apply bg-[#1B1B2F] text-white px-6 py-3 rounded-xl font-semibold hover:bg-[#2a2a45] transition-all;
+}
+
+.btn-outline {
+  @apply border-2 border-[#1A56DB] text-[#1A56DB] px-6 py-3 rounded-xl font-semibold hover:bg-[#1A56DB] hover:text-white transition-all;
 }
