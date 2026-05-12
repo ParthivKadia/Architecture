@@ -22,7 +22,7 @@ const Navbar = () => {
           {/* Logo */}
           <a href="#home" className="flex items-center gap-2.5 min-w-0">
             <img
-              src="/Storly-Trasn.png"
+              src="/LOGO_Main_2.png"
               alt="Storly Logo"
               className="h-9 w-9 sm:h-10 sm:w-10 rounded-xl object-contain shrink-0"
             />
