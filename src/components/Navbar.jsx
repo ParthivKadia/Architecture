@@ -4,7 +4,7 @@ import { Menu, X } from "lucide-react";
 
 const navLinks = [
   { name: "About us", id: "aboutus" },
-  { name: "Services", id: "services" },
+  { name: "Features", id: "features" },
   { name: "Pricing", id: "pricing" },
   { name: "Contact", id: "contact" },
   { name: "Registration", id: "registration" },

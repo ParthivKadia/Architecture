@@ -1,3 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-poppins: "Poppins", sans-serif;
+}
+
+html, body {
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-white text-slate-800 text-sm font-poppins antialiased;
+}
+
+button {
+  @apply cursor-pointer;
+}
+
+/* Section alternating rhythm */
+.section-white {
+  @apply bg-white;
+}
+
+.section-light {
+  @apply bg-[#F5F7FA];
+}
+
+.section-blue {
+  @apply bg-[#1A56DB];
+}
+
+.section-navy {
+  @apply bg-[#1B1B2F];
+}
+
+/* Inputs - blue focus ring */
+.input {
+  @apply rounded-xl border border-gray-200 p-4 w-full 
+  focus:outline-none focus:ring-2 focus:ring-[#1A56DB] 
+  transition text-[#1B1B2F] placeholder:text-gray-400;
+}
+
+/* Buttons */
+.btn-primary {
+  @apply bg-[#1A56DB] text-white px-6 py-3 rounded-full 
+  font-semibold hover:bg-[#1648c0] transition-all shadow-lg;
+}
+
+.btn-secondary {
+  @apply bg-[#1B1B2F] text-white px-6 py-3 rounded-full 
+  font-semibold hover:bg-[#2a2a45] transition-all;
+}
+
+.btn-outline {
+  @apply border-2 border-[#1A56DB] text-[#1A56DB] px-6 py-3 
+  rounded-full font-semibold hover:bg-[#1A56DB] hover:text-white transition-all;
+}
+
+/* Badge */
+.badge-blue {
+  @apply inline-flex items-center gap-2 bg-[#E6F1FB] 
+  text-[#1A56DB] text-xs font-semibold px-4 py-2 rounded-full;
+}
+
+/* Cards */
+.card-storly {
+  @apply bg-white border border-gray-200 rounded-2xl p-6 
+  hover:border-[#1A56DB] hover:shadow-[0_8px_30px_rgba(26,86,219,0.12)] transition;
+}
+
+/* Section divider rhythm:
+   Hero      → white
+   About     → white  
+   Services  → white
+   Pricing   → #F5F7FA (light)
+   Registration → white
+   Contact   → #F5F7FA (light)
+   Footer    → #1B1B2F (navy)
+*/
+
 /* @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
 @import "tailwindcss";
 
@@ -21,7 +103,11 @@ button {
 .input {
   @apply rounded-xl border border-gray-300 p-4 w-full focus:outline-none focus:ring-2 focus:ring-purple-500;
 } */
-@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+
+
+/* @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
 @import "tailwindcss";
 
 @theme {
@@ -58,4 +144,4 @@ button {
 
 .btn-outline {
   @apply border-2 border-[#1A56DB] text-[#1A56DB] px-6 py-3 rounded-xl font-semibold hover:bg-[#1A56DB] hover:text-white transition-all;
-}
+} */
